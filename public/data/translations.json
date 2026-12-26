@@ -134,6 +134,11 @@
         "fr": "Se connecter",
         "nl": "Aanmelden"
     },
+    "auth.notConfirmed": {
+        "en": "This account is not confirmed yet. Follow the link we mailed you.",
+        "fr": "Ce compte n'est pas encore confirmé. Suivez le lien que nous vous avons envoyé.",
+        "nl": "Deze account is nog niet bevestigd. Volg de link die we u gemaild hebben."
+    },
     "auth.signInErrorMsg": {
         "en": "Unfortunately, signing in failed.",
         "fr": "Malheureusement, la connexion a échoué.",
