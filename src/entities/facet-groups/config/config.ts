@@ -24,12 +24,7 @@ const config: IConfig = {
 
     defaultPageSize: 10,
 
-    api,
-    detailsUrl: api,
-    listUrl: api,
-    searchUrl: api + "/search", // counted search: rows plus the total the overview pages with
-    saveUrl: api,
-    deleteUrl: api,
+    api, // the *Url settings default to it, searchUrl to api + "/search"
 }
 
 export default config
