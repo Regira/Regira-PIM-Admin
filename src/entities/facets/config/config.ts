@@ -24,14 +24,7 @@ const config: IConfig = {
 
     defaultPageSize: 10,
 
-    api,
-    detailsUrl: api,
-    listUrl: api,
-    get searchUrl() {
-        return this.isComplex ? api + "/search" : api
-    },
-    saveUrl: api,
-    deleteUrl: api,
+    api, // the *Url settings default to it, searchUrl to api + "/search"
 }
 
 export default config
